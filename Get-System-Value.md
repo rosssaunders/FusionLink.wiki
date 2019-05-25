@@ -4,7 +4,7 @@ Returns a system value.
 
 # Syntax
 
-GETSYSTEMVALUE(portfolio_id, include_all_positions)
+GETSYSTEMVALUE(property)
 
 The GETSYSTEMVALUE function has the following arguments
 
