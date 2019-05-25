@@ -10,7 +10,6 @@ Using FusionInvest as a server
 
 * [[Get Connection Status|Get Connection Status]]
 * GETAVAILABLECONNECTIONS
-* SETCONNECTION
 * GETCONNECTION
 * GETCONNECTIONID
 * GETSERVICESTATUS
