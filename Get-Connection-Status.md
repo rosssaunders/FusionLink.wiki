@@ -11,6 +11,8 @@ The possible return values are:
 * Closing
 * Faulted
 
+If the connection is open and functioning normally the status will be "Opened"
+
 # Syntax
 
 GETCONNECTIONSTATUS()
