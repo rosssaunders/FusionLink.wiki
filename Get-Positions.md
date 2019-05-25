@@ -15,4 +15,4 @@ The GETPOSITIONS function has the following arguments
 
 | Formula  | Result |
 | ------------- | ------------- |
-| =GETPOSITIONS(12345)  | An array of position ids (MVTIDENTS) |
+| =GETPOSITIONS(12345)  | An array of position ids (MVTIDENT) |
