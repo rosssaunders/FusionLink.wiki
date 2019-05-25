@@ -15,4 +15,5 @@ The GETPOSITIONS function has the following arguments
 
 | Formula  | Result |
 | ------------- | ------------- |
-| =GETPOSITIONS(12345)  | An array of position ids (MVTIDENT) |
+| =GETPOSITIONS(12345)  | An array of open position ids (MVTIDENT) |
+| =GETPOSITIONS(12345, TRUE)  | An array of open & closed position ids (MVTIDENT) |
