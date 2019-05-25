@@ -8,7 +8,7 @@ Using FusionInvest as a server
 
 ### Connection Management
 
-* GETCONNECTIONSTATUS
+* [[Get Connection Status|Get Connection Status]]
 * GETAVAILABLECONNECTIONS
 * SETCONNECTION
 * GETCONNECTION
