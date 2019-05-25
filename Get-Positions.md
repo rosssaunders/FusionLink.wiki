@@ -9,7 +9,7 @@ GETPOSITIONS(portfolio_id, include_all_positions)
 The GETPOSITIONS function has the following arguments
 
 * **portfolio_id** Required. The Id of the portfolio.
-* * include_all_positions Optional. Whether to return all (including closed) positions in the portfolio.
+* **include_all_positions** Optional. Whether to return all (including closed) positions in the portfolio.
 
 # Example
 
