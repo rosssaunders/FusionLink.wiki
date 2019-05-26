@@ -1,18 +1,28 @@
-# Welcome to the FusionLink wiki!
+# FusionLink Help
 
 ## Getting Started with FusionLink
 
-Using FusionInvest as a server
+* [[Overview]]
 
-## Functions
+### Excel Client
+
+* [[Installing the FusionLink Excel client]]
+* [[Connecting Excel to a FusionLink server]]
+
+### FusionLink
+
+* [[Hosting]]
+* [[Refresh Options]]
+
+## Excel Client Functions
 
 ### Connection Management
 
-* [[Get Connection Status|Get Connection Status]]
-* [[Get Available Connections|Get Available Connections]]
-* [[Get Connection|Get Connection]]
-* [[Get Connection Id|Get Connection Id]]
-* [[Get Service Status|Get Service Status]]
+* [[Get Connection Status]]
+* [[Get Available Connections]]
+* [[Get Connection]]
+* [[Get Connection Id]]
+* [[Get Service Status]]
 
 ### Real-Time
 
@@ -24,4 +34,3 @@ Using FusionInvest as a server
 ### On-demand
 
 * [[Get Positions]]
-
