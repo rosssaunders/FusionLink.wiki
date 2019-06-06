@@ -13,6 +13,7 @@
 
 * [[Hosting]]
 * [[Refresh Options]]
+* [[Permissions]]
 
 ## Excel Client Functions
 
