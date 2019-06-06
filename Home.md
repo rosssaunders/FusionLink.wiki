@@ -34,3 +34,4 @@
 ### On-demand
 
 * [[Get Positions]]
+* [[Get Price History]]
