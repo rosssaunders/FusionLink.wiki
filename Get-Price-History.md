@@ -17,4 +17,4 @@ The GETPRICEHISTORY function has the following arguments
 | Formula  | Result |
 | ------------- | ------------- |
 | =GETPRICEHISTORY(67123123)  | An array of price history |
-| =GETPRICEHISTORY(12345, "01-JAN-2019", "31-MAY-2019")  | An array of open & closed position ids (MVTIDENT) |
+| =GETPRICEHISTORY(12345, "01-JAN-2019", "31-MAY-2019")  | An array of price history with the given start and end dates |
