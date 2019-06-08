@@ -6,6 +6,12 @@ FusionLink enables the user to request data from their FusionInvest / FusionCapi
 
 It works by adding a Toolkit which exposes a service which Excel communicates with to subscribe to and receive data.
 
+## Sample
+
+FusionLink can be used to augmenting existing to building complete dashboards.
+
+![Dashboard Demo](images/DashboardDemo.gif)
+
 ## Restrictions
 
 The communication between Excel and FusionInvest / FusionCapital only works on the same machine due to data licensing restrictions.
