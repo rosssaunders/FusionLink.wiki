@@ -1,6 +1,6 @@
 # Description
 
-Returns a list of position ids (MVTIDENT) of the given portfolio. By default only includes open positions.
+Returns a table arry of position ids (MVTIDENT) under the given portfolio (includes Positions in all sub portfolios). By default only includes open positions.
 
 # Syntax
 
