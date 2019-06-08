@@ -8,7 +8,7 @@ GETPRICEHISTORY(instument_id, start_date, end_date)
 
 The GETPRICEHISTORY function has the following arguments
 
-* **instrument_reference** Required. The Instrument reference (Reference of SICOVAM) of the instrument.
+* **instrument_reference** Required. The Instrument reference (Accepts either a Instrument Reference or a SICOVAM) of the instrument.
 * **start_date** Optional. Start date of the price range.
 * **end_date** Optional. End date of the price range.
 
