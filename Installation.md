@@ -6,6 +6,8 @@ All FusionInvest / FusionCapital Toolkits must be complied against your specific
 
 Please refer to the Readme.md in the root of the repo for instructions on how to build the project.
 
+Note: Building the FusionLink toolkit requires knowledge of Toolkit development. 
+
 ## Excel Client
 
 The Xll addin needs to be distributed as per your organisations policies.
