@@ -6,6 +6,9 @@ The possible return values are:
 
 * Started
 * Stopped
+* Not Connected
+
+This is an real-time function so will update automatically.
 
 # Syntax
 

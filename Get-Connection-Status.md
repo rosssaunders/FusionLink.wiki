@@ -13,6 +13,8 @@ The possible return values are:
 
 If the connection is open and functioning normally the status will be "Opened"
 
+This is an real-time function so will update automatically.
+
 # Syntax
 
 GETCONNECTIONSTATUS()

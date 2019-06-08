@@ -1,6 +1,8 @@
 # Description
 
-Returns the connection string of the connection to FusionInvest. This is the raw WCF connection string. This function is only useful for technical support.
+Returns the window title of the connection to FusionInvest. 
+
+This is an real-time function so will update automatically.
 
 # Syntax
 
@@ -10,4 +12,4 @@ GETCONNECTION()
 
 | Formula  | Result |
 | ------------- | ------------- |
-| =GETCONNECTION()  | "net.pipe://localhost/SophisDataService_15064" |
+| =GETCONNECTION()  | "Fusion Invest 7.1.3.19 (User.Name)" |

@@ -36,3 +36,4 @@
 
 * [[Get Positions]]
 * [[Get Price History]]
+* [[Get Curve Points]]

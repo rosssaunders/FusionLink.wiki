@@ -2,6 +2,8 @@
 
 Returns a system value.
 
+This is an real-time function so will update automatically.
+
 # Syntax
 
 GETSYSTEMVALUE(property)

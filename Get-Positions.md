@@ -17,3 +17,7 @@ The GETPOSITIONS function has the following arguments
 | ------------- | ------------- |
 | =GETPOSITIONS(12345)  | An array of open position ids (MVTIDENT) |
 | =GETPOSITIONS(12345, TRUE)  | An array of open & closed position ids (MVTIDENT) |
+
+# Demo
+
+![Get Price History Demo](images/GetPriceHistoryDemo.gif)
