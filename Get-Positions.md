@@ -20,4 +20,4 @@ The GETPOSITIONS function has the following arguments
 
 # Demo
 
-![Get Price History Demo](images/GetPriceHistoryDemo.gif)
+![Get Positions Demo](images/GetPositionsDemo.gif)
