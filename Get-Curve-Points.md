@@ -8,7 +8,7 @@ GETCURVEPOINTS(curreny, family, reference)
 
 The GETCURVEPOINTS function has the following arguments
 
-* **curreny** Required. The reference of the currency.
+* **currency** Required. The reference of the currency.
 * **family** Required. The family of the curve.
 * **reference** Required. The curve reference.
 
