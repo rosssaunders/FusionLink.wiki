@@ -19,3 +19,7 @@ The GETPOSITIONVALUE function has the following arguments
 | ------------- | ------------- |
 | =GETPOSITIONVALUE(12345, "Result")  | 100000 |
 | =GETPOSITIONVALUE(12345, "Theoretical")  | 100.34 |
+
+# Demo
+
+![Get Positions Demo](images/GetPositionsDemo.gif)
