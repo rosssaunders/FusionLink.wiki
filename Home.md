@@ -19,6 +19,7 @@
 * [[Refresh Options]]
 * [[Permissions]]
 * [[Show the FusionLink Info bar]]
+* [[Configuring the ribbon for FusionLink in 7.X and above]]
 
 ## Excel Client Functions
 
