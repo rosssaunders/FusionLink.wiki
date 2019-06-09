@@ -1,4 +1,4 @@
-![FusionLink ribbon](images/FusionLinkRibbon.png)
+![FusionLink ribbon](images/ExcelRibbon.PNG)
 
 # Portfolios
 
