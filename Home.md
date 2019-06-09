@@ -2,8 +2,8 @@
 
 ## Getting Started with FusionLink
 
-* [Overview]
-* [Installation]
+* [[Overview]]
+* [[Installation]]
 
 ### Excel Client
 
