@@ -27,5 +27,5 @@ INSERT INTO USER_RIGHT_TABLE (NAME, CATEGORY, RIGHT_TYPE, RIGHT, IDX, COMMENTS) 
 
 
 * [[Installing the FusionLink Excel client]]
-* [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
+* [[Setting up FusionLink to load the Xll Addin]]
 * [[Permissions]]
