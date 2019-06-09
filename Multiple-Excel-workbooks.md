@@ -2,4 +2,6 @@
 
 FusionLink handles multiple connections from Workbooks in the same or different Excel instances. The count of connected Excel instances is displayed on the Caption Bar.
 
-![Multiple clients](images/MultipleClients.png)
+In the example below you can see two different Excel instances connected and the Caption Bar showing "2 clients connected"
+
+![Multiple clients](images/MultipleClients.PNG)
