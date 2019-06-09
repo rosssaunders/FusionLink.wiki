@@ -1,1 +1,1 @@
-[Configuring the ribbon](images/RibbonTabDemo.gif)
+![Configuring the ribbon](images/RibbonTabDemo.gif)
