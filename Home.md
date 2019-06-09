@@ -13,7 +13,7 @@
 
 ### Excel Client
 
-* [[Connecting Excel to a FusionLink instance]]
+* [[Connecting-Excel-to-a-FusionLink-server]]
 * [[Multiple Excel workbooks]]
 * [[Loading and Calculating portfolios from Excel]]
 * [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
