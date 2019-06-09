@@ -1,0 +1,1 @@
+[Configuring the ribbon](images/RibbonTabDemo.gif)
