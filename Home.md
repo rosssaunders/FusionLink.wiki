@@ -10,12 +10,15 @@
 * [[Installing the FusionLink Excel client]]
 * [[Connecting Excel to a FusionLink server]]
 * [[Multiple Excel workbooks]]
+* [[Loading and Calculating portfolios from Excel]]
+* [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
 
 ### FusionLink
 
 * [[Hosting]]
 * [[Refresh Options]]
 * [[Permissions]]
+* [[Show the FusionLink Info bar]]
 
 ## Excel Client Functions
 
