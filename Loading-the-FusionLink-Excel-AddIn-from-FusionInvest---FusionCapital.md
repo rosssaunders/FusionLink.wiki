@@ -7,7 +7,7 @@ The location of the Xll Add is specified in the config file in the CustomParamet
 ```xml
 <CustomParameters>
    <clear />
-   <add Section="FusionLink" Entry="XllLocation" Value="%LOCALAPPDATA%\FusionLink\UAT" />
+   <add Section="FusionLink" Entry="XllLocation" Value="%LOCALAPPDATA%\FusionLink" />
 </CustomParameters>
 ```
 
