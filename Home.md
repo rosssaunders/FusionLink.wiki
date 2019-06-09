@@ -9,6 +9,7 @@
 
 * [[Installing the FusionLink Excel client]]
 * [[Connecting Excel to a FusionLink server]]
+* [[Multiple Excel workbooks]]
 
 ### FusionLink
 
