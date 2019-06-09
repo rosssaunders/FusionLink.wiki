@@ -1,6 +1,6 @@
 ![FusionLink ribbon](images/LoadCalculateRibbonExcel.png)
 
-# Portfolios
+# Portfolio button group
 
 ## Load (F8)
 
