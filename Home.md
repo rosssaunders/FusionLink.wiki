@@ -1,14 +1,19 @@
 # FusionLink Help
 
+## Installation
+
+* [[Installation]]
+* [[Installing the FusionLink Excel client]]
+* [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
+* [[Permissions]]
+
 ## Getting Started with FusionLink
 
 * [[Overview]]
-* [[Installation]]
 
 ### Excel Client
 
-* [[Installing the FusionLink Excel client]]
-* [[Connecting Excel to a FusionLink server]]
+* [[Connecting Excel to a FusionLink instance]]
 * [[Multiple Excel workbooks]]
 * [[Loading and Calculating portfolios from Excel]]
 * [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
@@ -17,7 +22,6 @@
 
 * [[Hosting]]
 * [[Refresh Options]]
-* [[Permissions]]
 * [[Show the FusionLink Info bar]]
 * [[Configuring the ribbon for FusionLink in 7.X and above]]
 
