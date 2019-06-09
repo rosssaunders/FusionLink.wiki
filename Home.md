@@ -1,15 +1,9 @@
 # FusionLink Help
 
-## Installation
-
-* [[Installation]]
-* [[Installing the FusionLink Excel client]]
-* [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
-* [[Permissions]]
-
 ## Getting Started with FusionLink
 
 * [[Overview]]
+* [Installation](Installation (Technical))
 
 ### Excel Client
 
