@@ -8,4 +8,4 @@ The load button will cause the connected FusionLink instance to perform an F8 on
 
 ## Calculate (F9)
 
-The calculate button will cause the connected FusionLink instance to perform an F9 on all the Portfolio's subscribed to via the [GETPORTFOLIOVALUE](Get-Portfolio-Value) and [GETPOSITIONVALUES](Get-Position-Value) function.
+The calculate button will cause the connected FusionLink instance to perform an F9 on all the Portfolio's subscribed to via the [GETPORTFOLIOVALUE](Get-Portfolio-Value) and [GETPOSITIONVALUES](Get-Position-Value) functions.
