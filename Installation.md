@@ -1,3 +1,5 @@
+The following guide is for technical staff on how to install and configure FusionLink.
+
 # Overview
 
 All FusionInvest / FusionCapital Toolkits must be complied against your specific version to ensure compatibility. 
