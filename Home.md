@@ -18,6 +18,7 @@
 * [[Refresh Options]]
 * [[Show the FusionLink Info bar]]
 * [[Configuring the ribbon for FusionLink in 7.X and above]]
+* [[Generating Excel functions from FusionInvest]]
 
 ## Excel Client Functions
 
