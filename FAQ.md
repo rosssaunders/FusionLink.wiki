@@ -1,6 +1,6 @@
 **Q. Is this a replacement for RiskCOM?**
 
-A. Not at all. This is a very lightweight excel add-in which just receives stream data from your FusionInvest client. All the heavy calculations are still done entirely by the client.
+A. Not at all. This is a very lightweight excel add-in which just receives streaming data from your FusionInvest client. All the heavy calculations are still done entirely by the client.
 
 **Q. Will this slow down my Excel?**
 
