@@ -1,5 +1,9 @@
 # FusionLink Help
 
+## FAQ
+
+* [[FAQ]]
+
 ## Getting Started with FusionLink
 
 * [[Overview]]
