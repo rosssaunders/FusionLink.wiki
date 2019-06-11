@@ -10,7 +10,7 @@ A. Yes, I promise it is not RiskCOM. Feel free the look at the source code! [htt
 
 ---
 
-**Q. Ok, I'm convinced this is not RiskCOM. Will this crash my Excel.**
+**Q. Ok, I'm convinced this is not RiskCOM. Will this crash my Excel?**
 
 A. No. I promise it will not crash your Excel, we love Excel possibly more that you do and treat Excel (and your spreadsheets with the respect they deserve!). 
 
