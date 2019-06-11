@@ -13,3 +13,7 @@ A. This depends. The process of streaming the numbers out of the FusionInvest cl
 FusionLink also needs to perform a compute (F9) of all portfolios that are subscribed to in Excel via the [[Get-Portfolio-Value]] or [[Get-Position-Value]] whether or not they are currently displayed on the screen. The impact on your FusionInvest client entirely depends on your portfolios.
 
 There are ways to optimize this using the Automatic Preference computing options. See [[Refresh Options]] for further details.
+
+**Q. Can you tell me what FusionLink is in under 5 seconds?**
+
+A. Bloomgberg Real-time BDP for FusionInvest portfolio data.
