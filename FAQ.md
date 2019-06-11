@@ -4,7 +4,7 @@ A. Not at all. This is a very lightweight excel add-in which just receives strea
 
 **Q. Will this slow down my Excel?**
 
-A. No. The underlying technology is the RTD functionality that has been in Excel since 2002. See [https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel]. The RTD Excel interface is used widely across the buy and sell side trading desks and is the exact same technology Bloomberg use to implement BDP real time streaming.
+A. No. The underlying technology is the RTD functionality that has been in Excel since 2002. See [https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel](https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel). The RTD Excel interface is used widely across the financial industry and in particular on trading desks and is the exact same technology Bloomberg uses to implement BDP real time streaming.
 
 **Q. Will this slow down my FusionInvest client?**
 
