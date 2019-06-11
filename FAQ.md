@@ -4,6 +4,12 @@ A. Not at all. This is a very lightweight excel add-in which just receives strea
 
 ---
 
+**Q. Are you sure it's not the same as RiskCOM? RiskCOM used to crash my Excels!**
+
+A. Yes, I promise it is not RiskCOM. Feel free the look at the source code! [https://github.com/RXDSolutions/FusionLink](https://github.com/RXDSolutions/FusionLink)
+
+---
+
 **Q. Will this slow down my Excel?**
 
 A. No. The underlying technology is the RTD functionality that has been in Excel since 2002. See [https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel](https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel). The RTD Excel interface is used widely across the financial industry and in particular on trading desks. It is the exact same technology Bloomberg uses to implement BDP real time streaming.
