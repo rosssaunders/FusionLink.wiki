@@ -7,7 +7,6 @@
 ## Getting Started with FusionLink
 
 * [[Overview]]
-* [[Installation]]
 
 ### Excel Client
 
@@ -23,6 +22,14 @@
 * [[Show the FusionLink Info bar]]
 * [[Configuring the ribbon for FusionLink in 7.X and above]]
 * [[Generating Excel functions from FusionInvest]]
+
+---
+
+## Installation
+
+The following is a technical guide for System Administrators on how to install FusionLink in your environment
+
+* [[Installation]]
 
 ---
 
