@@ -2,11 +2,11 @@
 
 A. Not at all. This is a very lightweight excel add-in which just receives stream data from your FusionInvest client. All the heavy calculations are still done entirely by the client.
 
-**Q. Will this slow down my Excel **
+**Q. Will this slow down my Excel**
 
 A. No. The underlying technology is the RTD functionality that has been in Excel since 2002. See [https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel](here). The RTD Excel interface is used widely across the buy and sell side trading desks and is the exact same technology Bloomberg use to implement BDP real time streaming.
 
-**Q. Will this slow down my FusionInvest client **
+**Q. Will this slow down my FusionInvest client**
 
 A. Slightly. The process of streaming the numbers out of the FusionInvest client takes a little time. In our testing of several thousand data points streaming takes under a second when the client performs a consolidation or calculation.
 
