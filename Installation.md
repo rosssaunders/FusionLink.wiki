@@ -21,12 +21,6 @@ The Xll addin needs to be distributed as per your organisations policies.
 1. Add all the output files to your Toolkit distribution directory.
 2. Add FusionLink to the AssemblyDLLs section of your config file.
 
-### Oracle
-
-Run the following against your database
-
-INSERT INTO USER_RIGHT_TABLE (NAME, CATEGORY, RIGHT_TYPE, RIGHT, IDX, COMMENTS) VALUES ('FusionLink', 'SDK Rights', 2, -1, (SELECT MAX(IDX)+1 FROM USER_RIGHT_TABLE), 'Access FusionLink');  
-
 
 * [[Installing the FusionLink Excel client]]
 * [[Setting up FusionLink to load the Xll Addin]]
