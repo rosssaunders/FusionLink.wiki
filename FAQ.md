@@ -18,7 +18,7 @@ A. No. I promise it will not crash your Excel, we love Excel possibly more than 
 
 **Q. Will this slow down my Excel?**
 
-A. No. The underlying technology is the RTD functionality that has been in Excel since 2002. See [https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel](https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel). The RTD Excel interface is used widely across the financial industry and in particular on trading desks. It is the exact same technology Bloomberg uses to implement BDP real time streaming.
+A. Not at all. The underlying technology is the RTD functionality that has been in Excel since 2002. See [https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel](https://support.microsoft.com/en-gb/help/289150/how-to-set-up-and-use-the-rtd-function-in-excel). The RTD Excel interface is used widely across the financial industry and in particular on trading desks. It is the exact same technology Bloomberg uses to implement BDP real time streaming.
 
 ---
 
