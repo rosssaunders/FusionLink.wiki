@@ -8,8 +8,8 @@ A. No. The underlying technology is the RTD functionality that has been in Excel
 
 **Q. Will this slow down my FusionInvest client?**
 
-A. Slightly. The process of streaming the numbers out of the FusionInvest client takes a little time. In our testing of several thousand data points streaming takes under a second when the client performs a consolidation or calculation.
+A. This depends. The process of streaming the numbers out of the FusionInvest client takes very little time. In our testing of several thousand data points streaming takes under a second when the client performs a consolidation or calculation.
 
-FusionLink also needs to perform a compute of all portfolios that are subscribed to in Excel whether or not they are currently displayed on the screen. The impact on your FusionInvest client depends on your portfolios.
+FusionLink also needs to perform a compute (F9) of all portfolios that are subscribed to in Excel via the [[Get-Portfolio-Value]] or [[Get-Position-Value]] whether or not they are currently displayed on the screen. The impact on your FusionInvest client entirely depends on your portfolios.
 
 There are ways to optimize this using the Automatic Preference computing options. See [[Refresh Options]] for further details.
