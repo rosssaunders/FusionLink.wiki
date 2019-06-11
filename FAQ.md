@@ -4,7 +4,7 @@ A. Not at all. This is a very lightweight excel add-in which just receives strea
 
 ---
 
-**Q. Are you sure it's not the same as RiskCOM? RiskCOM used to crash my Excel**
+**Q. Are you sure it's not the same as RiskCOM? RiskCOM used to crash my Excel!**
 
 A. Yes, I promise it is not RiskCOM. Feel free the look at the source code! [https://github.com/RXDSolutions/FusionLink](https://github.com/RXDSolutions/FusionLink)
 
