@@ -22,4 +22,4 @@ There are ways to optimize this using the Automatic Preference computing options
 
 **Q. Can you tell me what FusionLink is in under 5 seconds?**
 
-A. Bloomberg Real-time BDP functionality for FusionInvest portfolio data.
+A. Bloomberg BDP for FusionInvest portfolio data.
