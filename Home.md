@@ -30,6 +30,9 @@
 The following is a technical guide for System Administrators on how to install FusionLink in your environment
 
 * [[Installation]]
+* [[Permissions]]
+* [[FusionLink Toolkit]]
+* [[Excel Add-In]]
 
 ---
 
