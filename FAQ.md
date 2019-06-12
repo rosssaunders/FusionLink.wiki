@@ -35,3 +35,9 @@ There are ways to optimize this using the Automatic Preference computing options
 **Q. Can you tell me what FusionLink is in 6 words or less?**
 
 A. Bloomberg BDP for FusionInvest portfolio data.
+
+---
+
+**Q. Hey, this new [https://www.fusionfabric.cloud/](FusionFabric.cloud) looks great. Will FusionLink support it?**
+
+A. Hopefully one day yes. At the moment the API's required are not exposed but we are watching the developments in the FusinFabric.cloud space closely.
