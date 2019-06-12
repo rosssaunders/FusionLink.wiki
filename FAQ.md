@@ -38,6 +38,6 @@ A. Bloomberg BDP for FusionInvest portfolio data.
 
 ---
 
-**Q. Hey, this new [https://www.fusionfabric.cloud/](FusionFabric.cloud) looks great. Will FusionLink support it?**
+**Q. Hey, this new [FusionFabric.cloud](https://www.fusionfabric.cloud/) looks great. Will FusionLink support it?**
 
 A. Hopefully one day yes. At the moment the API's required are not exposed but we are watching the developments in the FusinFabric.cloud space closely.
