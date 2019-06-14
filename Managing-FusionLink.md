@@ -1,6 +1,4 @@
-# Hosting
-
-FusionLink is embedded with a running FusionInvest / FusionCapital instance via a Toolkit. 
+FusionLink is embedded with a running FusionInvest / FusionCapital instance. 
 
 To allow each running instance of FusionInvest to host its own server, each instance is given it's own unique identifier based on the Windows Process Id.
 
