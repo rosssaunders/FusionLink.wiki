@@ -11,7 +11,7 @@ GETPORTFOLIOPROPERTY(portfolio_id, property)
 The GETPORTFOLIOPROPERTY function has the following arguments
 
 * **portfolio_id** Required. The Id (IDENT) of the portfolio.
-* **property** Required. The name of the property. (Case Sensitive). The following are available:
+* **property** Required. The name of the property. (Case insensitive). The following are available:
   - Name
   - FullPath
   - ParentId
