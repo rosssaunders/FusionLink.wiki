@@ -51,6 +51,7 @@ The following is a technical guide for System Administrators on how to install F
 * [[Get Portfolio Value]]
 * [[Get System Value]]
 * [[Get Portfolio Date]]
+* [[Get Portfolio Property]]
 
 ### On-demand
 
