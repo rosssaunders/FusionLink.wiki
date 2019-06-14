@@ -12,10 +12,9 @@ The GETPORTFOLIOPROPERTY function has the following arguments
 
 * **portfolio_id** Required. The Id (IDENT) of the portfolio.
 * **property** Required. The name of the property. (Case insensitive). The following are available:
+  - Name
   - FullPath
   - ParentId
-  - Name
-  - ParentName
 
 # Example
 
@@ -24,4 +23,3 @@ The GETPORTFOLIOPROPERTY function has the following arguments
 | =GETPORTFOLIOVALUE(12345, "FullPath")  | ROOT:Funds:Equity:LongShort:Europe |
 | =GETPORTFOLIOVALUE(12345, "ParentId")  | 24551 |
 | =GETPORTFOLIOVALUE(12345, "Name")  | Europe |
-| =GETPORTFOLIOVALUE(12345, "ParentName")  | LongShort |
