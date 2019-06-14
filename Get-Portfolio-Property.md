@@ -1,6 +1,6 @@
 # Description
 
-Returns the value of a portfolio property. Portfolio properties are information about a portfolio that isn't available as columns.  
+Returns the value of a portfolio property. Portfolio properties are information about a portfolio that is not available as a column.  
 
 This is an real-time function so will update automatically.
 
