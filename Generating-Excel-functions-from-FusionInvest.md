@@ -15,7 +15,7 @@ Creates a single formula on the clipboard with the selected Portfolio or Positio
 
 ## Copy Row(s) as Excel FusionLink Reference
 
-Creates a table of formulas on the clipboard with the selected Portfolio's or Positions and all the displayed columns. 
+Creates a table of formulas on the clipboard with the selected Portfolios or Positions and all the displayed columns. 
 
 ### Example for Positions
 
