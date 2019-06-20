@@ -1,13 +1,15 @@
 # FusionLink Help
 
+## FAQ
+
+* [[FAQ]]
+
 ## Getting Started with FusionLink
 
 * [[Overview]]
-* [[Installation]]
 
 ### Excel Client
 
-* [[Installing the FusionLink Excel client]]
 * [[Connecting Excel to a FusionLink server]]
 * [[Multiple Excel workbooks]]
 * [[Loading and Calculating portfolios from Excel]]
@@ -15,13 +17,39 @@
 
 ### FusionLink
 
-* [[Hosting]]
+* [[Managing FusionLink]]
 * [[Refresh Options]]
-* [[Permissions]]
 * [[Show the FusionLink Info bar]]
 * [[Configuring the ribbon for FusionLink in 7.X and above]]
+* [[Generating Excel functions from FusionInvest]]
 
-## Excel Client Functions
+---
+
+## Installation
+
+The following is a technical guide for System Administrators on how to install FusionLink in your environment
+
+* [[Permissions]]
+* [[FusionLink Toolkit]]
+* [[Excel Add-In]]
+
+---
+
+## Excel Functions
+
+### Real-Time
+
+* [[Get Position Value]]
+* [[Get Portfolio Value]]
+* [[Get System Value]]
+* [[Get Portfolio Date]]
+* [[Get Portfolio Property]]
+
+### On-demand
+
+* [[Get Positions]]
+* [[Get Price History]]
+* [[Get Curve Points]]
 
 ### Connection Management
 
@@ -30,16 +58,4 @@
 * [[Get Connection]]
 * [[Get Connection Id]]
 * [[Get Service Status]]
-
-### Real-Time
-
-* [[Get Position Value]]
-* [[Get Portfolio Value]]
-* [[Get System Value]]
-* [[Get Portfolio Date]]
-
-### On-demand
-
-* [[Get Positions]]
-* [[Get Price History]]
-* [[Get Curve Points]]
+* [[Get Last Message Received Time]]
