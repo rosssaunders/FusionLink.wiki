@@ -58,4 +58,4 @@ The following is a technical guide for System Administrators on how to install F
 * [[Get Connection]]
 * [[Get Connection Id]]
 * [[Get Service Status]]
-* [[Get-Last-Message-Received-Time]]
+* [[Get Last Message Received Time]]
