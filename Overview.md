@@ -1,6 +1,6 @@
 # Overview
 
-FusionLink enables the user to request data from their FusionInvest / FusionCapital clients directly into Excel. Both Real-Time and On-Demand data can be requested.
+FusionLink enables the user to request data from their FusionInvest clients directly into Excel. Both Real-Time and On-Demand data can be requested.
 
 ## How it works
 
