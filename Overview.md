@@ -8,7 +8,7 @@ It works by adding a Toolkit which exposes a service which Excel communicates wi
 
 ## Sample
 
-FusionLink can be used to augmenting existing spreadsheets to building complete real-time dashboards.
+FusionLink can be used to augmenting existing spreadsheets to building complete real-time dashboards. The following video shows Excel updating in real-time in line with FusionInvest.
 
 ![Dashboard Demo](images/RealTimeDemo.gif)
 
