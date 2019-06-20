@@ -37,14 +37,6 @@ The following is a technical guide for System Administrators on how to install F
 
 ## Excel Functions
 
-### Connection Management
-
-* [[Get Connection Status]]
-* [[Get Available Connections]]
-* [[Get Connection]]
-* [[Get Connection Id]]
-* [[Get Service Status]]
-
 ### Real-Time
 
 * [[Get Position Value]]
@@ -58,3 +50,12 @@ The following is a technical guide for System Administrators on how to install F
 * [[Get Positions]]
 * [[Get Price History]]
 * [[Get Curve Points]]
+
+### Connection Management
+
+* [[Get Connection Status]]
+* [[Get Available Connections]]
+* [[Get Connection]]
+* [[Get Connection Id]]
+* [[Get Service Status]]
+* [[Get-Last-Message-Received-Time]]
