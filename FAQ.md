@@ -41,3 +41,41 @@ A. Bloomberg BDP for FusionInvest portfolio data.
 **Q. Hey, this new [FusionFabric.cloud](https://www.fusionfabric.cloud/) looks great. Will FusionLink support it?**
 
 A. Hopefully one day yes. At the moment the API's required are not exposed but we are watching the developments in the FusinFabric.cloud space closely.
+
+---
+
+Q. Does FusionLink perform any aggregations or calculations?
+A. None. All calculations are performed by FusionInvest and the results simply streamed to excel.
+
+---
+
+Q. Do I need my portfolio views open in FusionInvest in order to see the numbers in Excel?
+A. No. FusionLink hooks into the core calculation engine and retrieves the values from there. If also detects an F9 calculation and will perform the F9 on all portfolios currently not displayed as well. 
+
+---
+
+Q. Do I need my FusionInvest loaded to see the numbers?
+A. Yes. FusionInvest works entirely in the FusionInvest client so in order to see numbers in Excel, FusionInvest needs to be loaded. 
+
+---
+
+Q. Are the on-demand function 'live'? E.g. will new positions automatically appear in the results of the GETPOSITIONS function?
+A. No. On-demand functions need to be re-run to see refreshed results.
+
+---
+
+Q. What versions of Excel are supported?
+A. At the moment only Excel 2016 has been tested, however the Excel-DNA project which the Excel add in is based should support all versions from Excel 2007 and above.
+
+---
+
+Q. What version of .net is required to run the client and toolkit?
+A. 
+ - The Excel Xll client requires .net 4.7.2 to be installed. 
+ - 7.1.3 of the Toolkit requires .net 4.5.2
+ - 7.2 of the Toolkit requires .net 4.6.2
+
+---
+
+Q. With the FusionLink Xll add-in installed in my Excel, are all the usual other functions of Excel available? Can I still use my Bloomberg functions, download data from my reporting system.
+A. Absolutely. By using the FusionLink Xll, there are no restrictions placed upon Excel. All the functionality of Excel is still 100% available for you to use.
