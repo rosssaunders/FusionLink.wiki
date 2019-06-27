@@ -1,16 +1,16 @@
-**Q. Do I need a Toolkit license to run this?"
+**Q. Do I need a Toolkit license to run this?"**
 
 A. Yes, as this is essentially a custom Toolkit at the moment your organisation needs a developer license in order to install it and run in production. 
 
 ---
 
-**Q. I don't have a toolkit license. Can you help?
+**Q. I don't have a toolkit license. Can you help?**
 
 A. Unfortunately not, but please contact your sales rep and ask them about them supporting third party Toolkits without requiring a full developer license.
 
 ---
 
-**Q. I have Integration Services. Could you use that instead of toolkit? 
+**Q. I have Integration Services. Could you use that instead of toolkit?**
 
 A. Unfortunately not. Integration Services doesn't offer a real-time streaming API that re-calculates with each tick of the market. The other reason is in order to be compliant with market data licensing (each trader has potentially different exchange permissions) the numbers need to be streamed from software where this logic is handled correctly. In all that means Toolkit has to be used at this moment.
 
