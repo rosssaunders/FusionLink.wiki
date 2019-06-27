@@ -1,6 +1,6 @@
 **Q. Do I need a Toolkit license to run this?"**
 
-A. Yes, as this is essentially a custom Toolkit at the moment your organisation needs a developer license in order to install it and run in production. 
+A. Yes, as this is essentially a custom Toolkit, at the moment your organisation needs a developer license in order to install it and run in production. 
 
 ---
 
