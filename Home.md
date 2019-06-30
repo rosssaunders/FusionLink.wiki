@@ -32,6 +32,7 @@ The following is a technical guide for System Administrators on how to install F
 * [[Permissions]]
 * [[FusionLink Toolkit]]
 * [[Excel Add-In]]
+* [[Running FusionLink in Citrix / RemoteApps / Terminal Services]]
 
 ---
 
