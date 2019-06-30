@@ -104,3 +104,29 @@ A.
 **Q. With the FusionLink Xll add-in installed in my Excel, are all the usual other functions of Excel available? Can I still use my Bloomberg functions, download data from my reporting system.**
 
 A. Absolutely. By using the FusionLink Xll, there are no restrictions placed upon Excel. All the functionality of Excel is still 100% available for you to use.
+
+---
+
+**Q. Can I subscribe to virtual cash / FX positions?**
+
+A. In order for FusionLink to identify a position in the system it requires a MVTIDENT to use as the position reference. For cash positions before 7.2 these identifiers were generated at runtime so it isn't possible. After 7.2, cash positions are given a real MVTIDENT so subscriptions are possible.
+
+For virtual FX positions my understanding is that these identifiers are still generated at run-time so subscriptions are not possible.
+
+---
+
+**Q. Does FusionLink still work when there is a modal window displayed in the client? Will data still stream?**
+
+A. Yes. The FusionInvest client is still processing events in real-time and FusionLink is able to stream those values out to Excel.
+
+---
+
+**Q. Does FusionLink work with User columns marked "Async"**
+
+A. Yes with a problem. Async user columns are calculated after the consolidation has been performed which is when FusionLink grabs the data. This means that the value sent to Excel is always one calculation behind. If your position is on fast moving market data this may not be an issue for you however you'll need to review your use case.
+
+---
+
+**Q. How does this work with Citrix?**
+
+Please see [[Running FusionLink in Citrix / RemoteApps / Terminal Services]]
