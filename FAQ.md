@@ -130,3 +130,9 @@ A. Yes with a problem. Async user columns are calculated after the consolidation
 **Q. How does this work with Citrix?**
 
 Please see [[Running FusionLink in Citrix / RemoteApps / Terminal Services]]
+
+---
+
+**Q. What happens if I prices date the FusionLink instance?**
+
+A. The data streamed to Excel is the exact same data from your FusionInvest client so the data will also be historical prices. Please see the [[Get Portfolio Date]] function that will change automatically with the data of your system. You can then setup conditional formatting rules in Excel to highlight if you are now looking at live numbers.
