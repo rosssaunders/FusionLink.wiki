@@ -94,16 +94,13 @@ A. At the moment only Excel 2016 has been tested, however the Excel-DNA project 
 
 **Q. What version of .net is required to run the client and toolkit?**
 
-A. 
- - The Excel Xll client requires .net 4.7.2 to be installed. 
- - 7.1.3 of the Toolkit requires .net 4.5.2
- - 7.2 of the Toolkit requires .net 4.6.2
+A. Both the Xll client and the Toolkit require .net 4.7.2.
 
 ---
 
 **Q. With the FusionLink Xll add-in installed in my Excel, are all the usual other functions of Excel available? Can I still use my Bloomberg functions, download data from my reporting system.**
 
-A. Absolutely. By using the FusionLink Xll, there are no restrictions placed upon Excel. All the functionality of Excel is still 100% available for you to use.
+A. Absolutely, by using the FusionLink Xll, there are no restrictions placed upon Excel. All the functionality of Excel is still 100% available for you to use.
 
 ---
 
