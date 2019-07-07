@@ -27,4 +27,4 @@ A table array with the following columns
 
 # Demo
 
-![Get Price History Demo](images/GetPriceHistoryDemo.gif)
+[ ![](images/GetPriceHistoryDemo.gif) ](images/GetPriceHistoryDemo.gif)
