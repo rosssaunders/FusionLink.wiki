@@ -6,7 +6,7 @@ To allow each running instance of FusionInvest to host its own server, each inst
 
 To allow a user to easily identify which FusionLink instance they are connecting to, the Id is displayed in the Caption Bar. 
 
-![Caption Bar Process Id](images\CaptionBarAutomatic.png "Caption Bar Process Id")
+![Automatic](images/CaptionBarAutomatic.png "Automatic")
 
 In the example above the unique id is 19880. 
 
@@ -18,7 +18,7 @@ See [Configuring-the-ribbon-for-FusionLink-in-7.X-and-above](Configuring-the-rib
 
 # Dashboard #
 
-![Dashboard](images\Dashboard.png "Dashboard")
+![Dashboard](images/Dashboard.png "Dashboard")
 
 In order to monitor and control FusionLink a dashboard is included which can be loaded via the "Load FusionLink Dashboard" command. 
 
@@ -31,7 +31,7 @@ Clicking the "FusionLink" icon will load this help.
  - **Portfolio**: The number of unique portfolio / column pairs subscribed to via all clients. This is driven by the [[GET PORTFOLIO VALUE]] function.
  - **Position**: The number of unique position / column pairs subscribed to via all clients. This is driven by the [[GET POSITION VALUE]] function.
  - **System**: The number of subscriptions to [[GET SYSTEM VALUE]] function.
- - **Portfolio Property**: The number of unique portfolio / property pairs subscribed to via all clients. This is driven by the [[GET PORTFOLIO PROPRTY]] function.
+ - **Portfolio Property**: The number of unique portfolio / property pairs subscribed to via all clients. This is driven by the [[GET PORTFOLIO PROPERTY]] function.
 
 ## Properties ##
 
