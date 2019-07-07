@@ -9,20 +9,19 @@
 * [[Overview]]
 * [[Installation]]
 
+### FusionLink
+
+* [[Managing FusionLink]]
+* [[Refresh Options]]
+* [[Configuring the ribbon for FusionLink in 7.X and above]]
+* [[Generating Excel functions from FusionInvest]]
+
 ### Excel Client
 
 * [[Connecting Excel to a FusionLink server]]
 * [[Multiple Excel workbooks]]
 * [[Loading and Calculating portfolios from Excel]]
 * [[Loading the FusionLink Excel AddIn from FusionInvest / FusionCapital]]
-
-### FusionLink
-
-* [[Managing FusionLink]]
-* [[Refresh Options]]
-* [[Show the FusionLink Info bar]]
-* [[Configuring the ribbon for FusionLink in 7.X and above]]
-* [[Generating Excel functions from FusionInvest]]
 
 ---
 
