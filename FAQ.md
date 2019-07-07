@@ -132,4 +132,4 @@ Please see [[Running FusionLink in Citrix / RemoteApps / Terminal Services]]
 
 **Q. What happens if I prices date my FusionInvest client?**
 
-A. The data streamed to Excel is the exact same data from your FusionInvest client so the data will also be historical. Please see the [[Get Portfolio Date]] function that will change automatically with the data of your system. You can then setup conditional formatting rules in Excel to highlight if you are not looking at live numbers.
+A. The data streamed to Excel is the exact same data from your FusionInvest client so the data will also be historical. Please see the [[Get Portfolio Date]] function that will change automatically with the date of your system. You can then setup conditional formatting rules in Excel to highlight if you are not looking at live numbers.
