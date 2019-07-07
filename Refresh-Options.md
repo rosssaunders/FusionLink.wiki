@@ -2,11 +2,11 @@
 
 The refreshing of data is based upon the user's preferences and the automatic computing setting
 
-![AutomaticComputingPreferences](images/AutomaticComputingPreferences.png)
+[ ![](images/AutomaticComputingPreferences.png) ](images/AutomaticComputingPreferences.png)
 
 ## Folio, Portfolio with P&L, Portfolio without P&L
 
-![Automatic](images/CaptionBarAutomatic.png "Caption Bar Automatic")
+[ ![](images/CaptionBarAutomatic.png) ](images/CaptionBarAutomatic.png)
 
 With each automatic computation (which recalculates the positions and portfolio based on changing market data) the values are sent to the FusionLink clients.
 
@@ -14,7 +14,7 @@ If FusionLink is in Automatic mode, "Automatic" is displayed on the Caption Bar.
 
 ## Quotation, Nothing
 
-![On F9](images/CaptionBarOnF9.png "Caption Bar On F9")
+[ ![](images/CaptionBarOnF9.png) ](images/CaptionBarOnF9.png)
 
 Values are only sent to FusionLink clients when the user presses F9 and forces a recalculation of their portfolio.
 
