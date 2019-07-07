@@ -1,5 +1,3 @@
-# FusionLink Help
-
 ## FAQ
 
 * [[FAQ]]
