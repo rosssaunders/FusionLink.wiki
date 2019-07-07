@@ -22,4 +22,4 @@ The GETPOSITIONVALUE function has the following arguments
 
 # Demo
 
-![Get Position Value Demo](images/GetPositionsDemo.gif)
+[ ![](images/GetPositionsDemo.gif) ](images/GetPositionsDemo.gif)
