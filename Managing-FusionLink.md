@@ -6,7 +6,7 @@ To allow each running instance of FusionInvest to host its own server, each inst
 
 To allow a user to easily identify which FusionLink instance they are connecting to, the Id is displayed in the Caption Bar. 
 
-![Automatic](images/CaptionBarAutomatic.png "Automatic")
+[ ![](images/CaptionBarAutomatic.png) ](images/CaptionBarAutomatic.png)
 
 In the example above the unique id is 19880. 
 
@@ -18,7 +18,7 @@ See [Configuring-the-ribbon-for-FusionLink-in-7.X-and-above](Configuring-the-rib
 
 # Dashboard #
 
-![Dashboard](images/Dashboard.png "Dashboard")
+[ ![](images/Dashboard.png) ](images/Dashboard.png)
 
 In order to monitor and control FusionLink a dashboard is included which can be loaded via the "Load FusionLink Dashboard" command. 
 
