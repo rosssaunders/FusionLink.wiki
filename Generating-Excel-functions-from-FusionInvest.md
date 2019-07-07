@@ -13,7 +13,7 @@ Creates a single formula on the clipboard with the selected Portfolio or Positio
 
 =GETPORTFOLIOVALUE(29945, "Result") or =GETPOSITIONVALUE(121211, "Number of Securities")
 
-![Copy Cell demo](images/CopyCell.gif)
+[ ![](images/CopyCell.gif) ](images/CopyCell.gif)
 
 ## Copy Row(s) as Excel FusionLink Reference
 
@@ -33,4 +33,4 @@ Creates a table of formulas on the clipboard with the selected Portfolios or Pos
 | 12345 | =GETPORTFOLIOVALUE(12345, "Portfolio Name") | =GETPORTFOLIOVALUE(12345, "Result") | =GETPORTFOLIOVALUE(12345, "Result curr.global") |
 | 12346 | =GETPORTFOLIOVALUE(12345, "Portfolio Name") | =GETPORTFOLIOVALUE(12345, "Result") | =GETPORTFOLIOVALUE(12345, "Result curr.global") |
 
-![Copy Row demo](images/CopyRows.gif)
+[ ![](images/CopyRows.gif) ](images/CopyRows.gif)
