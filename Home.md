@@ -25,17 +25,6 @@
 
 ---
 
-## Installation
-
-The following is a technical guide for System Administrators on how to install FusionLink in your environment
-
-* [[Permissions]]
-* [[FusionLink Toolkit]]
-* [[Excel Add-In]]
-* [[Running FusionLink in Citrix / RemoteApps / Terminal Services]]
-
----
-
 ## Excel Functions
 
 ### Real-Time
@@ -60,3 +49,14 @@ The following is a technical guide for System Administrators on how to install F
 * [[Get Connection Id]]
 * [[Get Service Status]]
 * [[Get Last Message Received Time]]
+
+---
+
+## Installation
+
+The following is a technical guide for System Administrators on how to install FusionLink in your environment
+
+* [[Permissions]]
+* [[FusionLink Toolkit]]
+* [[Excel Add-In]]
+* [[Running FusionLink in Citrix / RemoteApps / Terminal Services]]
