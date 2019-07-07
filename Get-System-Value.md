@@ -12,7 +12,7 @@ The GETSYSTEMVALUE function has the following arguments
 
 * **property** Required. The system value to return. 
  - IsRealTimeEnabled 
- - PortfolioDate (same as [[GETPORTFOLIODATE]])
+ - PortfolioDate (same as [[GETPORTFOLIODATE](Get-Portfolio-Date)])
 
 # Example
 
