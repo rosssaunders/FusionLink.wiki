@@ -4,9 +4,9 @@ The following is a technical guide for System Administrators on how to install F
 
 ## Permissions ##
 
-### Oracle
+In order to control access to FusionLink a new user permission has been added which will enable / disable the Toolkit from starting up. To add the permission to your FusionInvest installation, please run the following.
 
-In order to add the permission for FusionLink, run the following against your database
+### Oracle
 
 INSERT INTO USER_RIGHT_TABLE (NAME, CATEGORY, RIGHT_TYPE, RIGHT, IDX, COMMENTS) VALUES ('FusionLink', 'SDK Rights', 2, -1, (SELECT MAX(IDX)+1 FROM USER_RIGHT_TABLE), 'Access FusionLink');  
 
@@ -20,9 +20,8 @@ After enabling FusionLink for a user or group, that user will need to restart th
 
 ## Building the binaries
 
+Either download the latest release from [[https://github.com/RXDSolutions/FusionLink/releases]] or build the source code. 
 Please refer to the Readme.md in the root of the repo for instructions on how to build the project.
-
-Note: Building the FusionLink toolkit requires knowledge of Toolkit development. 
 
 ### Toolkit installation
 
@@ -40,9 +39,7 @@ Within the Custom Parameters section of the Risk.Config file the following confi
 
 ## Excel Client
 
-The Excel client is an Xll add-in which needs to be distributed for the end users PC's. his can be done is many different way depending on your organisation setup. 
-
-Note: Your organisation may have policies about how to distribute Excel Add-Ins to workstations. 
+The Excel client is an Xll add-in which needs to be distributed for the end users PC's. This can be done is many different ways depending on your organisation setup. 
 
 ## Register Add-In
 
