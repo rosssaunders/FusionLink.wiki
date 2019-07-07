@@ -30,7 +30,7 @@ A. Yes, I promise it's not RiskCOM. Please feel free to look at the source code!
 
 **Q. Ok, I'm convinced this is not RiskCOM but will it crash my Excel?**
 
-A. No. I promise it will not crash your Excel. We love Excel, possibly more than you do, and will always treat Excel (and your spreadsheets) with the respect it deserves! 
+A. No. I promise it will not crash your Excel. We love Excel and will always treat Excel with the respect it deserves. 
 
 ---
 
