@@ -1,4 +1,4 @@
-![FusionLink ribbon](images/LoadCalculateRibbonExcel.png)
+[ ![](images/LoadCalculateRibbonExcel.png) ](images/LoadCalculateRibbonExcel.png)
 
 # Portfolio button group
 
