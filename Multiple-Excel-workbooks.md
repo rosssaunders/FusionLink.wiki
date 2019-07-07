@@ -4,4 +4,4 @@ FusionLink handles multiple connections from Workbooks in the same or different 
 
 In the example below you can see two different Excel instances connected and the Caption Bar showing "2 clients connected"
 
-![Multiple clients](images/MultipleClients.PNG)
+[ ![](images/MultipleClients.PNG) ](images/MultipleClients.PNG)
