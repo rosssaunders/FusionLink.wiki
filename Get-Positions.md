@@ -26,4 +26,4 @@ The GETPOSITIONS function has the following arguments
 
 # Demo
 
-![Get Positions Demo](images/GetPositionsDemo.gif)
+[ ![](images/GetPositionsDemo.gif) ](images/GetPositionsDemo.gif)
