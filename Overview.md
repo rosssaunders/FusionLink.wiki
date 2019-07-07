@@ -14,7 +14,7 @@ FusionLink can be used to extend your FusionInvest client into Excel for buildin
 
 The following video shows Excel updating in real-time in line with FusionInvest. Please note that video shows the same numbers displayed in FusionInvest however this is for demonstration purposes only. The data is being streamed out from the core engine and not the grid on display.
 
-![Dashboard Demo](images/RealTimeDemo.gif)
+[ ![](images/RealTimeDemo.gif) ](images/RealTimeDemo.gif)
 
 ## Real-time data
 
